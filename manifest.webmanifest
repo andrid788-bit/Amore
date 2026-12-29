@@ -3,8 +3,8 @@
   "short_name": "Amore",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#3b0614",
-  "theme_color": "#3b0614",
+  "background_color": "#1a1015",
+  "theme_color": "#6d142d",
   "icons": [
     {
       "src": "./icons/icon-192.png",
@@ -14,8 +14,7 @@
     {
       "src": "./icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
